@@ -25,9 +25,3 @@ I worked on KNIME data preparation, dashboard design and interactive filters for
 The two Excel exports match row for row on nine shared fields. I used the export with coordinates once. Its 258,672 rows represent 133,873 distinct INSTANCEID values. I retained one row per ID and selected 2015–2020 by crash date, giving 106,403 reports. A point-in-polygon join matched 103,188 reports to 50 statistical neighborhoods. The map excludes 3,215 unmatched reports. All years use the same 2020 boundaries.
 
 These are counts of recorded crashes, not risk per trip. Traffic volumes, road length and reporting practices can affect comparisons. The 2020 total was 14,691 versus 17,254 in 2019. The extract alone cannot explain that difference.
-
-## Using the files
-
-Open index.html in a browser. Choose a neighborhood by map or dropdown. Year, weather and lighting update the citywide comparison and local charts.
-
-The CSV contains one row per observed area, year, weather and lighting combination. Sum reports for totals. Columns starting with hour, crash and road are separate breakdowns of the same reports. Do not add them across families. Hour values mark the beginning of four-hour windows. Exact coordinates and person-level data are excluded.
