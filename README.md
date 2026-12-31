@@ -6,9 +6,9 @@ Where do reported crashes concentrate in Cincinnati, and how does the collision 
 
 [Interactive map](https://ellieephan.github.io/Cincinnati-Crash-Atlas/) · [Case study](https://ellieephan.github.io/Cincinnati-Crash-Atlas/report.html) · [Download aggregate data](crash_summary.csv)
 
-[![Where crashes cluster — 8,257 Westwood reports](overview.svg)](https://ellieephan.github.io/Retail-Margin-Lab/studio.html#Cincinnati)
+[![Where crashes cluster — 8,257 Westwood reports](overview.svg)](https://ellieephan.github.io/Cincinnati-Crash-Atlas/)
 
-**[Explore all seven dashboards](https://ellieephan.github.io/Retail-Margin-Lab/studio.html#Cincinnati)** · Expand any comparison below to stay on GitHub.
+**[Compare neighborhoods](https://ellieephan.github.io/Cincinnati-Crash-Atlas/)** · Expand any comparison below to stay on GitHub.
 
 <details>
 <summary><b>Westwood</b> · 8,257 Westwood reports</summary>
